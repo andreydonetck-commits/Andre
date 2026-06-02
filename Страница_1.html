@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="author" content="Студент">
+    <meta name="keywords" content="спорт, новости, футбол, хоккей, теннис, Xtemplate">
+    <meta name="description" content="Страница информации о спортивном портале">
+    <title>Xtemplate.ru — О сайте</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #d4e0f0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1300px;
+            min-width: 320px;
+            width: 90%;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* ШАПКА */
+        .header {
+            background: #1a4f8b;
+            padding: 40px 30px;
+            border-bottom: 3px solid #4aa3df;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            font-weight: 600;
+            margin: 0;
+        }
+        .header .heading3 {
+            font-size: 1rem;
+            color: #c8e2ff;
+            margin-top: 5px;
+        }
+
+        /* НАВИГАЦИЯ */
+        .top-nav {
+            background: #e8f0fe;
+            padding: 12px 30px;
+            border-bottom: 1px solid #c5d5ea;
+            text-align: center;
+        }
+        .top-nav a {
+            text-decoration: none;
+            color: #1a4f8b;
+            font-weight: 600;
+            font-size: 1rem;
+            margin: 0 15px;
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: all 0.2s;
+        }
+        .top-nav a:hover {
+            background: #4aa3df;
+            color: #ffffff;
+        }
+
+        /* ОСНОВНОЙ КОНТЕНТ */
+        .content {
+            padding: 40px;
+        }
+
+        .content h1 {
+            font-size: 2rem;
+            color: #1a4f8b;
+            font-weight: 600;
+            border-left: 5px solid #4aa3df;
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Стили для блоков Heading 2 + BUTTON */
+        .info-block {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            background: #f0f6ff;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            border-radius: 16px;
+            border: 1px solid #d0e0f0;
+            transition: all 0.2s;
+        }
+        .info-block:hover {
+            background: #e8f0fe;
+            transform: translateX(5px);
+        }
+        .info-block h2 {
+            font-size: 1.3rem;
+            color: #1a4f8b;
+            font-weight: 600;
+            margin: 0;
+        }
+        .btn {
+            background: #e8e2ce;
+            border: 1px solid #d1c7a6;
+            padding: 8px 25px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #1a4f8b;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn:hover {
+            background: #4aa3df;
+            color: #ffffff;
+            border-color: #4aa3df;
+        }
+
+        /* Блок с несколькими кнопками */
+        .buttons-group {
+            background: #f0f6ff;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            border-radius: 16px;
+            border: 1px solid #d0e0f0;
+        }
+        .buttons-group h2 {
+            font-size: 1.3rem;
+            color: #1a4f8b;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .group-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* Дополнительный блок */
+        .extra-block {
+            background: #e8f0fe;
+            padding: 20px 25px;
+            margin-top: 20px;
+            border-radius: 16px;
+            border: 1px solid #c5d9f0;
+            text-align: center;
+        }
+        .extra-block h2 {
+            font-size: 1.3rem;
+            color: #1a4f8b;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        /* ПОДВАЛ */
+        .footer {
+            background: #1a4f8b;
+            color: #c8e2ff;
+            padding: 15px 25px;
+            text-align: center;
+            font-size: 0.8rem;
+            border-top: 2px solid #4aa3df;
+        }
+
+        @media (max-width: 600px) {
+            .info-block {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- ШАПКА -->
+    <header class="header">
+        <h1>Xtemplate.ru</h1>
+        <div class="heading3">все новости мира спорта</div>
+    </header>
+
+    <!-- НАВИГАЦИЯ (Главная → index.html, О сайте → текущая страница) -->
+    <nav class="top-nav">
+    <a href="index.html">Главная</a>
+    <a href="Страница_1.html" style="background: #4aa3df; color: white;">О сайте</a>
+    <a href="Страница_2.html">Контакты</a>
+</nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="content">
+        <h1>Разделы </h1>
+
+        <!-- Heading 2 + BUTTON (7 блоков по макету) -->
+        <div class="info-block">
+            <h2>🏆 Новости футбола</h2>
+            <button class="btn">Подробнее</button>
+        </div>
+
+        <div class="info-block">
+            <h2>🥅 Хоккей: плей-офф КХЛ</h2>
+            <button class="btn">Смотреть обзор</button>
+        </div>
+
+        <div class="info-block">
+            <h2>🎾 Теннис: Australian Open</h2>
+            <button class="btn">Результаты</button>
+        </div>
+
+        <div class="info-block">
+            <h2>🏀 Баскетбол: матчи НБА</h2>
+            <button class="btn">Статистика</button>
+        </div>
+
+        <div class="info-block">
+            <h2>⛷️ Биатлон: Кубок мира</h2>
+            <button class="btn">Расписание</button>
+        </div>
+
+        <div class="info-block">
+            <h2>🥊 Единоборства: UFC турнир</h2>
+            <button class="btn">Видео боёв</button>
+        </div>
+
+        <div class="info-block">
+            <h2>🏃 Легкая атлетика: чемпионат</h2>
+            <button class="btn">Результаты</button>
+        </div>
+
+        <!-- Heading 2 + Buttons (группа кнопок) -->
+        <div class="buttons-group">
+            <h2>⚡ Быстрые ссылки</h2>
+            <div class="group-buttons">
+                <button class="btn">Новости</button>
+                <button class="btn">Интервью</button>
+                <button class="btn">Аналитика</button>
+                <button class="btn">Видео</button>
+                <button class="btn">Трансляции</button>
+            </div>
+        </div>
+
+        <!-- Дополнительный блок (Heading 2 + Button) -->
+        <div class="extra-block">
+            <h2>📧 Подпишись на рассылку</h2>
+            <button class="btn">Подписаться</button>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <p>© 2026 Xtemplate.ru | Спортивный портал — все новости спорта в одном месте</p>
+    </footer>
+</div>
+
+</body>
+</html>

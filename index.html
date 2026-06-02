@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="author" content="Студент">
+    <meta name="keywords" content="Xtemplate, спорт, новости, футбол, хоккей, веб-сайт, HTML5, CSS3, резиновый дизайн">
+    <meta name="description" content="Спортивные новости — сайт по макету Xtemplate.ru">
+    <title>Xtemplate.ru — Спортивные новости</title>
+    
+    <!-- Подключение CSS файлов -->
+    <link rel="stylesheet" href="structsauta.css">
+    <link rel="stylesheet" href="formattext.css">
+    <link rel="stylesheet" href="formatizobr.css">
+    <link rel="stylesheet" href="formatfailovmenu.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- ШАПКА: Xtemplate.ru + Heading 3 -->
+    <header class="header">
+        <h1>Xtemplate.ru</h1>
+        <div class="heading3">Все новости о мире спорта</div>
+    </header>
+    
+    <!-- НАВИГАЦИЯ: Главная | О сайте -->
+    <nav class="top-nav">
+    <a href="index.html" style="background: #4aa3df; color: white;">Главная</a>
+    <a href="Страница_1.html">О сайте</a>
+    <a href="страница_2.html">Контакты</a>
+</nav>
+
+    <!-- ОСНОВНОЙ БЛОК: левая колонка + правая колонка -->
+    <div class="layout">
+        <!-- ЛЕВАЯ КОЛОНКА — Heading 1 + спортивные новости и ссылки -->
+        <aside class="left-col">
+            <h2>Основное</h2>
+            <div class="news-text">
+                <p><strong>Главные спортивные новости сегодня:</strong> Сборная России по футболу одержала волевую победу в товарищеском матче. 
+                В КХЛ «Ак Барс» обыграл ЦСКА в овертайме. Теннисист Медведев вышел в четвертьфинал престижного турнира. 
+                Легкая атлетика: российские прыгуны завоевали три медали на международных соревнованиях.</p>
+                <p>Следите за обновлениями и самыми свежими результатами. Подписывайтесь на рассылку, чтобы не пропустить важное.</p>
+            </div>
+            <!-- Список ссылок на спортивные разделы -->
+            <ul class="sport-links">
+                <li><a href="#">Футбол → Новости РФПЛ, еврокубки</a></li>
+                <li><a href="#">Хоккей → КХЛ, НХЛ, трансферы</a></li>
+                <li><a href="#">Теннис → ATP, WTA, турниры Большого шлема</a></li>
+                <li><a href="#">Баскетбол → Евролига, НБА, сборная</a></li>
+                <li><a href="#">Биатлон → Кубок мира, чемпионаты</a></li>
+                <li><a href="#">Единоборства → UFC, MMA, бокс</a></li>
+            </ul>
+
+            <!-- ФОРМА ДЛЯ ДОБАВЛЕНИЯ ВИДА СПОРТА -->
+            <div class="sport-form-modern">
+                <div class="form-header">
+                    <h3>🏅 Добавить вид спорта</h3>
+                    <p>Заполните информацию: вид спорта, олимпийский статус, логотип, сезон, формат</p>
+                </div>
+                <form id="styledSportForm">
+                    <!-- Вид спорта (выпадающий список + ввод) -->
+                    <div class="modern-field">
+                        <label>🏆 Вид спорта *</label>
+                        <input type="search" name="sportName" id="sportNameInput" placeholder="Например: Футбол, Биатлон..." list="sportsCatalog" required>
+                        <datalist id="sportsCatalog">
+                            <option>Футбол</option>
+                            <option>Хоккей</option>
+                            <option>Баскетбол</option>
+                            <option>Волейбол</option>
+                            <option>Теннис</option>
+                            <option>Биатлон</option>
+                            <option>Плавание</option>
+                            <option>Гимнастика</option>
+                            <option>Сноуборд</option>
+                        </datalist>
+                        <div class="inline-tip">🔍 Поиск + выпадающий список (HTML5 list + search)</div>
+                    </div>
+
+                    <!-- Олимпийский чекбокс -->
+                    <div class="modern-field">
+                        <label>🏅 Олимпийский статус</label>
+                        <div class="checkbox-flex">
+                            <label><input type="checkbox" name="olympic" value="олимпийский"> Является олимпийским видом спорта</label>
+                        </div>
+                    </div>
+
+                    <!-- Логотип файл -->
+                    <div class="modern-field">
+                        <label>📎 Логотип спорта (файл)</label>
+                        <input type="file" name="sportLogo" accept="image/png, image/jpeg, image/jpg, image/svg+xml">
+                    </div>
+
+                    <!-- Описание -->
+                    <div class="modern-field">
+                        <label>📝 Описание вида спорта</label>
+                        <textarea name="description" rows="3" placeholder="Ключевые особенности, история развития..."></textarea>
+                    </div>
+
+                    <!-- Зимний / летний + одиночный / командный -->
+                    <div class="double-group">
+                        <div class="modern-field">
+                            <label>❄️ Сезонность</label>
+                            <div class="radio-flex">
+                                <label><input type="radio" name="seasonType" value="зимний" checked> Зимний</label>
+                                <label><input type="radio" name="seasonType" value="летний"> Летний</label>
+                            </div>
+                        </div>
+                        <div class="modern-field">
+                            <label>👥 Формат участия</label>
+                            <div class="radio-flex">
+                                <label><input type="radio" name="teamType" value="одиночный" checked> Одиночный</label>
+                                <label><input type="radio" name="teamType" value="командный"> Командный</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Популярность и цвет -->
+                    <div class="double-group">
+                        <div class="modern-field">
+                            <label>📊 Популярность (range)</label>
+                            <div class="range-wrapper">
+                                <input type="range" id="popularRangeSlider" name="popularity" min="0" max="100" value="72">
+                                <span id="rangeValueShow" class="range-value-badge">72%</span>
+                            </div>
+                        </div>
+                        <div class="modern-field">
+                            <label>🎨 Цвет команды / ассоциации</label>
+                            <div class="color-preview">
+                                <input type="color" name="teamColor" id="teamColorPicker" value="#2c7bc0">
+                                <span id="colorCodeDisplay" style="font-family: monospace;">#2c7bc0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Дата и время -->
+                    <div class="double-group">
+                        <div class="modern-field">
+                            <label>📅 Дата основания (date)</label>
+                            <input type="date" name="foundationDate" value="2000-01-01">
+                        </div>
+                        <div class="modern-field">
+                            <label>⏰ Обычное время старта (time)</label>
+                            <input type="time" name="startTime" value="18:00">
+                        </div>
+                    </div>
+
+                    <div class="double-group">
+                        <div class="modern-field">
+                            <label>📆 Дата турнира (datetime-local)</label>
+                            <input type="datetime-local" name="tournamentDate" value="2026-07-20T19:00">
+                        </div>
+                        <div class="modern-field">
+                            <label>🗓️ Месяц проведения (month)</label>
+                            <input type="month" name="monthSeason" value="2026-08">
+                        </div>
+                    </div>
+
+                    <!-- Контакты -->
+                    <div class="double-group">
+                        <div class="modern-field">
+                            <label>📞 Контактный телефон (tel)</label>
+                            <input type="tel" name="phone" placeholder="+7 999 123-45-67">
+                        </div>
+                        <div class="modern-field">
+                            <label>✉️ E-mail федерации</label>
+                            <input type="email" name="email" placeholder="info@sport.ru">
+                        </div>
+                    </div>
+
+                    <!-- Сайт -->
+                    <div class="modern-field">
+                        <label>🌐 Официальный сайт (url)</label>
+                        <input type="url" name="website" placeholder="https://sportfederation.ru">
+                    </div>
+
+                    <!-- Доп. список -->
+                    <div class="modern-field">
+                        <label>📋 Доп. список (тип list - выберите категорию)</label>
+                        <input type="text" name="sportCategory" list="categoryList" placeholder="Выберите категорию">
+                        <datalist id="categoryList">
+                            <option>Игровой вид спорта</option>
+                            <option>Циклический</option>
+                            <option>Силовой</option>
+                            <option>Сложнокоординационный</option>
+                        </datalist>
+                    </div>
+
+                    <div class="btn-actions">
+                        <button type="reset" class="btn-clear">Очистить</button>
+                        <button type="submit" class="btn-save">Сохранить вид спорта</button>
+                    </div>
+                    <div id="modernFeedback" class="feedback-modern"></div>
+                </form>
+            </div>
+        </aside>
+
+        <!-- ПРАВАЯ КОЛОНКА — поиск, контакты, записи, рубрика, архивы, спасибо -->
+        <main class="right-col">
+            <!-- Поиск -->
+            <div class="search-block" style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+                <div style="flex: 1;">
+                    <h3>Поиск</h3>
+                    <input type="text" class="search-input" placeholder="Что ищем...?">
+                </div>
+                <div>
+                    <img src="maket/logo.png" alt="Картинка" style="height: 60px; width: auto; border-radius: 10px;">
+                </div>
+            </div>
+
+            <!-- Контакты -->
+            <div class="contacts">
+                <div class="contact-line">
+                    <div class="contact-item"><span>Звонок</span> +7 (999) 123-45-67</div>
+                    <div class="contact-item"><span>Адрес</span> ул. Тверская, 12</div>
+                    <div class="contact-item"><span>Категория</span> Спорт</div>
+                    <div class="contact-item"><span>admin</span> sport@xtemplate.ru</div>
+                </div>
+            </div>
+
+            <!-- Блок "Записи" -->
+            <div class="records-block">
+                <div class="records-title">Записи</div>
+                <ul class="records-items">
+                    <li>Футбол: обзор тура</li>
+                    <li>Хоккей: плей-офф КХЛ</li>
+                    <li>Теннис: Australian Open</li>
+                    <li>Баскетбол: матчи НБА</li>
+                    <li>Биатлон: Кубок мира</li>
+                    <li>Единоборства: UFC турнир</li>
+                    <li>Легкая атлетика: чемпионат</li>
+                </ul>
+            </div>
+
+            <!-- Блок "Рубрика" -->
+            <div class="rubric-block">
+                <div class="rubric-title">Рубрика</div>
+                <ul class="rubric-items">
+                    <li>Новости спорта</li>
+                    <li>Интервью со звездами</li>
+                    <li>Аналитика и прогнозы</li>
+                    <li>Видеообзоры матчей</li>
+                </ul>
+            </div>
+
+            <!-- Блок "Архивы" -->
+            <div class="archives-block">
+                <div class="archives-title">Архивы</div>
+                <ul class="archives-items">
+                    <li>Март 2026</li>
+                    <li>Февраль 2026</li>
+                    <li>Январь 2026</li>
+                    <li>Весь 2025 год</li>
+                </ul>
+            </div>
+
+            <!-- Блок "Спасибо!" -->
+            <div class="thanks-block">
+                <div class="thanks-title">Спасибо!</div>
+                <ul class="thanks-items">
+                    <li>Поддержать проект</li>
+                    <li>Поделиться новостью</li>
+                    <li>Подписаться на рассылку</li>
+                    <li>Написать отзыв</li>
+                </ul>
+            </div>
+
+            <!-- Heading 3 (четыре раза) -->
+            <div class="right-footer-headings">
+                <div class="heading3-item">Политика пользователя</div>
+                <div class="heading3-item">Правила платформы</div>
+                <div class="heading3-item">Отзывы о платформе</div>
+                <div class="heading3-item">Будущее платформы</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <p>© 2026 Xtemplate.ru | Спортивный портал — все новости спорта в одном месте</p>
+    </footer>
+</div>
+
+</body>
+</html>

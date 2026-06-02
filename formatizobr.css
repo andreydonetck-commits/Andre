@@ -1,0 +1,53 @@
+/* ============================================ */
+/* ЧАСТЬ 3. ФОРМАТИРОВАНИЕ ИЗОБРАЖЕНИЙ         */
+/* ============================================ */
+
+/* Фоновое изображение для всей страницы */
+body {
+    background: url('maket/fon2.jpg') center/cover no-repeat fixed;
+}
+
+/* Фоновое изображение шапки */
+.header::before {
+    background-image: url('fon2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Затемнение для изображения */
+.header::after {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Изображение в блоке поиска */
+.right-col img {
+    height: 60px;
+    width: auto;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+.right-col img:hover {
+    transform: scale(1.05);
+}
+
+/* Стили для всех изображений */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Поле выбора цвета в форме */
+.color-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.color-preview input[type="color"] {
+    width: 60px;
+    height: 50px;
+    padding: 4px;
+    border-radius: 16px;
+}

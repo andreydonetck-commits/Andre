@@ -1,0 +1,133 @@
+/* ============================================ */
+/* ЧАСТЬ 2. ФОРМАТИРОВАНИЕ ТЕКСТА              */
+/* ============================================ */
+
+/* Основной шрифт страницы */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Текст в шапке */
+.header h1 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px black;
+    margin: 0;
+}
+
+.header .heading3 {
+    font-size: 1rem;
+    color: #c8e2ff;
+    margin-top: 5px;
+    font-weight: normal;
+    text-shadow: 1px 1px 2px black;
+}
+
+/* Текст навигации */
+.top-nav a {
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #1a4f8b;
+    margin-right: 25px;
+}
+
+/* Заголовок левой колонки */
+.left-col h2 {
+    font-size: 2rem;
+    color: #1a4f8b;
+    font-weight: 600;
+    border-left: 5px solid #4aa3df;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* Текст новостей */
+.news-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.news-text p {
+    margin-bottom: 12px;
+}
+
+/* Заголовки блоков в правой колонке */
+.search-block h3 {
+    font-size: 1.2rem;
+    color: #1a4f8b;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.records-title,
+.rubric-title,
+.archives-title,
+.thanks-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #1a4f8b;
+    margin-bottom: 15px;
+    border-left: 4px solid #4aa3df;
+    padding-left: 12px;
+}
+
+/* Текст контактов */
+.contact-item {
+    color: #2c5a6e;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.contact-item span {
+    font-weight: bold;
+    color: #1a4f8b;
+}
+
+/* Текст в подвале */
+.footer {
+    font-size: 0.8rem;
+}
+
+/* Текст формы */
+.sport-form-modern .form-header h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+}
+
+.sport-form-modern .form-header p {
+    opacity: 0.9;
+    font-size: 0.85rem;
+    margin-top: 6px;
+}
+
+.modern-field label {
+    display: block;
+    font-weight: 600;
+    color: #1e3a5f;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+.range-value-badge {
+    background: #1a4f8b;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 40px;
+    font-weight: bold;
+    min-width: 70px;
+    text-align: center;
+}
+
+.inline-tip {
+    font-size: 0.7rem;
+    color: #5b6e8c;
+    margin-top: 5px;
+}

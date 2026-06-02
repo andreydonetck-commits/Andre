@@ -1,0 +1,167 @@
+/* ============================================ */
+/* ЧАСТЬ 4. ФОРМАТИРОВАНИЕ СПИСКОВ И МЕНЮ      */
+/* ============================================ */
+
+/* НАВИГАЦИОННОЕ МЕНЮ */
+.top-nav a {
+    text-decoration: none;
+    color: #1a4f8b;
+    margin-right: 25px;
+    transition: color 0.2s ease;
+}
+
+.top-nav a:hover {
+    color: #4aa3df;
+}
+
+/* СПИСОК ССЫЛОК В ЛЕВОЙ КОЛОНКЕ */
+.sport-links {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sport-links li {
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #c5d9f0;
+    padding-bottom: 8px;
+}
+
+.sport-links a {
+    text-decoration: none;
+    color: #1a4f8b;
+    font-weight: 500;
+    display: block;
+    padding: 5px 8px;
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+
+.sport-links a:hover {
+    background: #4aa3df;
+    color: #ffffff;
+    padding-left: 15px;
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ ВСЕХ СПИСКОВ В ПРАВОЙ КОЛОНКЕ */
+.records-items,
+.rubric-items,
+.archives-items,
+.thanks-items {
+    list-style: none;
+}
+
+.records-items li,
+.rubric-items li,
+.archives-items li,
+.thanks-items li {
+    margin: 8px 0;
+    padding: 10px 12px;
+    border-bottom: 1px solid #dce8f5;
+    color: #2c3e50;
+    font-weight: 500;
+    border-radius: 12px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+/* Убираем нижнюю границу у последнего элемента */
+.records-items li:last-child,
+.rubric-items li:last-child,
+.archives-items li:last-child,
+.thanks-items li:last-child {
+    border-bottom: none;
+}
+
+/* ЭФФЕКТ НАВЕДЕНИЯ ДЛЯ ВСЕХ ПУНКТОВ СПИСКОВ */
+.records-items li:hover,
+.rubric-items li:hover,
+.archives-items li:hover,
+.thanks-items li:hover {
+    background: linear-gradient(135deg, #4aa3df 0%, #2c7bc0 100%);
+    color: #ffffff;
+    transform: translateX(5px);
+    box-shadow: 0 2px 8px rgba(26, 79, 139, 0.2);
+    border-bottom-color: transparent;
+}
+
+/* Heading 3 в правой колонке (как меню/список) */
+.right-footer-headings {
+    margin-top: 40px;
+    border-top: 1px solid #c5d9f0;
+    padding-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.heading3-item {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1a4f8b;
+    background: #e8f0fe;
+    padding: 8px 18px;
+    border-radius: 30px;
+    text-align: center;
+    border: 1px solid #c5d9f0;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.heading3-item:hover {
+    background: #4aa3df;
+    color: #ffffff;
+    transform: scale(1.02);
+}
+
+/* РАДИО И ЧЕКБОКС В ФОРМЕ (элементы выбора) */
+.radio-flex, 
+.checkbox-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background: #f0f7fe;
+    padding: 10px 18px;
+    border-radius: 40px;
+    margin-top: 5px;
+}
+
+.radio-flex label, 
+.checkbox-flex label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 0;
+}
+
+/* КНОПКИ ФОРМЫ */
+.btn-save {
+    background: linear-gradient(95deg, #f59e0b, #d97706);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-clear {
+    background: #94a3b8;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-save:hover { 
+    transform: translateY(-2px); 
+    filter: brightness(1.05); 
+}
+
+.btn-clear:hover { 
+    background: #64748b; 
+}

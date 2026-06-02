@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="author" content="Студент">
+    <meta name="keywords" content="спорт, новости, контакты, футбол, хоккей, теннис, Xtemplate">
+    <meta name="description" content="Контакты спортивного портала — свяжитесь с нами">
+    <title>Xtemplate.ru — Контакты</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #d4e0f0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1300px;
+            min-width: 320px;
+            width: 90%;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* ШАПКА */
+        .header {
+            background: #1a4f8b;
+            padding: 40px 30px;
+            border-bottom: 3px solid #4aa3df;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            font-weight: 600;
+            margin: 0;
+        }
+        .header .heading3 {
+            font-size: 1rem;
+            color: #c8e2ff;
+            margin-top: 5px;
+        }
+
+        /* НАВИГАЦИЯ */
+        .top-nav {
+            background: #e8f0fe;
+            padding: 12px 30px;
+            border-bottom: 1px solid #c5d5ea;
+            text-align: center;
+        }
+        .top-nav a {
+            text-decoration: none;
+            color: #1a4f8b;
+            font-weight: 600;
+            font-size: 1rem;
+            margin: 0 15px;
+            padding: 5px 15px;
+            border-radius: 20px;
+            transition: all 0.2s;
+        }
+        .top-nav a:hover {
+            background: #4aa3df;
+            color: #ffffff;
+        }
+
+        /* ОСНОВНОЙ КОНТЕНТ */
+        .content {
+            padding: 40px;
+        }
+
+        .content h1 {
+            font-size: 2rem;
+            color: #1a4f8b;
+            font-weight: 600;
+            border-left: 5px solid #4aa3df;
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* ДВУХКОЛОНОЧНАЯ СТРУКТУРА ДЛЯ КОНТАКТОВ */
+        .contacts-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .contacts-info {
+            flex: 1;
+            background: #f0f6ff;
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid #d0e0f0;
+        }
+
+        .contacts-info h2 {
+            color: #1a4f8b;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-left: 4px solid #4aa3df;
+            padding-left: 12px;
+        }
+
+        .contact-detail {
+            margin-bottom: 20px;
+            padding: 12px;
+            background: #ffffff;
+            border-radius: 12px;
+            transition: all 0.2s;
+        }
+        .contact-detail:hover {
+            transform: translateX(5px);
+            background: #e8f0fe;
+        }
+        .contact-detail strong {
+            color: #1a4f8b;
+            font-size: 1.1rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .contact-detail span {
+            color: #2c3e50;
+        }
+
+        /* ФОРМА ОБРАТНОЙ СВЯЗИ */
+        .contact-form {
+            flex: 1;
+            background: #f0f6ff;
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid #d0e0f0;
+        }
+
+        .contact-form h2 {
+            color: #1a4f8b;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-left: 4px solid #4aa3df;
+            padding-left: 12px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #1a4f8b;
+            margin-bottom: 6px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #b8cde0;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-family: inherit;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4aa3df;
+            box-shadow: 0 0 0 2px rgba(74,163,223,0.2);
+        }
+
+        .btn-submit {
+            background: linear-gradient(95deg, #1a4f8b, #2c7bc0);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 40px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.2s;
+        }
+        .btn-submit:hover {
+            background: #4aa3df;
+            transform: translateY(-2px);
+        }
+
+        /* ИНФОРМАЦИОННЫЕ КАРТОЧКИ */
+        .info-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .card {
+            flex: 1;
+            min-width: 200px;
+            background: linear-gradient(135deg, #1a4f8b, #2c7bc0);
+            color: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        .card p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* ПОДВАЛ */
+        .footer {
+            background: #1a4f8b;
+            color: #c8e2ff;
+            padding: 15px 25px;
+            text-align: center;
+            font-size: 0.8rem;
+            border-top: 2px solid #4aa3df;
+        }
+
+        @media (max-width: 768px) {
+            .contacts-layout {
+                flex-direction: column;
+            }
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- ШАПКА -->
+    <header class="header">
+        <h1>Xtemplate.ru</h1>
+        <div class="heading3">все новости мира спорта</div>
+    </header>
+
+    <!-- НАВИГАЦИЯ (подключение к главной и второй странице) -->
+    <nav class="top-nav">
+        <a href="index.html">Главная</a>
+        <a href="Страница_1.html">О сайте</a>
+        <a href="Страница_2.html" style="background: #4aa3df; color: white;">Контакты</a>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="content">
+        <h1>📞 Свяжитесь с нами</h1>
+
+        <!-- ДВУХКОЛОНОЧНЫЙ БЛОК: информация + форма -->
+        <div class="contacts-layout">
+            <!-- Левая колонка: контактная информация -->
+            <div class="contacts-info">
+                <h2>Наши контакты</h2>
+                
+                <div class="contact-detail">
+                    <strong>📍 Адрес</strong>
+                    <span>г. Москва, ул. Тверская, д. 12, офис 45</span>
+                </div>
+                
+                <div class="contact-detail">
+                    <strong>📞 Телефон</strong>
+                    <span>+7 (999) 123-45-67</span>
+                </div>
+                
+                <div class="contact-detail">
+                    <strong>✉️ E-mail</strong>
+                    <span>sport@xtemplate.ru</span>
+                </div>
+                
+                <div class="contact-detail">
+                    <strong>🕐 Режим работы</strong>
+                    <span>Пн-Пт: 9:00 - 21:00<br>Сб-Вс: 10:00 - 18:00</span>
+                </div>
+                
+                <div class="contact-detail">
+                    <strong>🌐 Социальные сети</strong>
+                    <span>Telegram | VK | YouTube</span>
+                </div>
+            </div>
+
+            <!-- Правая колонка: форма обратной связи -->
+            <div class="contact-form">
+                <h2>Напишите нам</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label>Ваше имя *</label>
+                        <input type="text" placeholder="Иван Иванов" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Ваш E-mail *</label>
+                        <input type="email" placeholder="ivan@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Тема обращения *</label>
+                        <select required>
+                            <option value="">-- Выберите тему --</option>
+                            <option>Вопрос о спортивных новостях</option>
+                            <option>Сотрудничество</option>
+                            <option>Реклама на сайте</option>
+                            <option>Предложить новость</option>
+                            <option>Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Сообщение *</label>
+                        <textarea rows="4" placeholder="Ваше сообщение..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">📨 Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- ИНФОРМАЦИОННЫЕ КАРТОЧКИ (статистика портала) -->
+        <div class="info-cards">
+            <div class="card">
+                <h3>1500+</h3>
+                <p>спортивных новостей</p>
+            </div>
+            <div class="card">
+                <h3>500+</h3>
+                <p>эксклюзивных интервью</p>
+            </div>
+            <div class="card">
+                <h3>50+</h3>
+                <p>видов спорта</p>
+            </div>
+            <div class="card">
+                <h3>100K+</h3>
+                <p>читателей в месяц</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <p>© 2026 Xtemplate.ru | Спортивный портал — все новости спорта в одном месте</p>
+        <p style="margin-top: 5px;">Контакты: sport@xtemplate.ru | +7 (999) 123-45-67</p>
+    </footer>
+</div>
+
+</body>
+</html>
